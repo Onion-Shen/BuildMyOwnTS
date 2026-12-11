@@ -1,0 +1,12 @@
+{"id":1,"method":"initialize","params":{}}
+{"id":2,"method":"setBreakpoints","params":{"lines":[6]}}
+{"id":3,"method":"run","params":{}}
+{"id":4,"method":"threads"}
+{"id":5,"method":"stackTrace","params":{}}
+{"id":6,"method":"scopes","params":{"frameId":0}}
+{"id":7,"method":"variables","params":{"variablesReference":1000000}}
+{"id":8,"method":"evaluate","params":{"expression":"items.length + 1"}}
+{"id":9,"method":"stepIn"}
+{"id":10,"method":"evaluate","params":{"expression":"a"}}
+{"id":11,"method":"continue"}
+{"id":12,"method":"disconnect"}

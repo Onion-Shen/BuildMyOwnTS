@@ -51,14 +51,14 @@ Makefile
 install_manifest.txt
 compile_commands.json
 
+# macOS
+.DS_Store
+
 # Temporary files
 *.tmp
 *.log
 *.bak
 *.swp
-
-# vcpkg
-vcpkg_installed/
 
 # debug information files
 *.dwo
@@ -66,3 +66,6 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Node dev tools
+node_modules/

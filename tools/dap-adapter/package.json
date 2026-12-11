@@ -1,0 +1,9 @@
+{
+  "name": "bmts-dap-adapter",
+  "private": true,
+  "type": "module",
+  "description": "Minimal Debug Adapter Protocol bridge for the bmts TypeScript runtime",
+  "scripts": {
+    "test": "node --test test/session.test.ts"
+  }
+}

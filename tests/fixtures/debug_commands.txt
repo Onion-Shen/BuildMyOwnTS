@@ -1,0 +1,15 @@
+break 6
+run
+print items.length
+step
+bt
+locals
+next
+finish
+print total
+next
+print total
+print items.join("-")
+continue
+continue
+quit

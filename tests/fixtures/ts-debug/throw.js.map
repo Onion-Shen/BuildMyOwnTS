@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "file": "throw.js",
+  "sourceRoot": "",
+  "sources": [
+    "throw.ts"
+  ],
+  "sourcesContent": [
+    "function fail(): number {\n  throw new Error(\"boom\");\n}\n\nconsole.log(\"before\");\nfail();\nconsole.log(\"after\");\n"
+  ],
+  "names": [],
+  "mappings": "AAAA;AACA;AACA;AACA;AACA;AACA;AACA;AACA"
+}

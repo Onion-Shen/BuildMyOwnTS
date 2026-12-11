@@ -1,0 +1,37 @@
+(bmts) break 6
+breakpoint 1 at tests/fixtures/debug_app.js:6
+(bmts) run
+paused at tests/fixtures/debug_app.js:6
+    6 | let total = add(items.length);
+(bmts) print items.length
+3
+(bmts) step
+paused at tests/fixtures/debug_app.js:2 (step)
+    2 |   let b = a + 1;
+(bmts) bt
+#0  add  tests/fixtures/debug_app.js:2
+#1  main  tests/fixtures/debug_app.js:6
+(bmts) locals
+a = 3
+b = <uninitialized>
+(bmts) next
+paused at tests/fixtures/debug_app.js:3 (step)
+    3 |   return b;
+(bmts) finish
+paused at tests/fixtures/debug_app.js:6
+    6 | let total = add(items.length);
+(bmts) print total
+error: cannot access 'total' before initialization
+(bmts) next
+paused at tests/fixtures/debug_app.js:7 (step)
+    7 | debugger;
+(bmts) print total
+4
+(bmts) print items.join("-")
+"1-2-3"
+(bmts) continue
+paused at tests/fixtures/debug_app.js:7 (debugger)
+    7 | debugger;
+(bmts) continue
+program exited with code 0
+(bmts) quit

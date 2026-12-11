@@ -1,0 +1,15 @@
+{"id":1,"result":{"file":"tests/fixtures/debug_app.js","lines":9}}
+{"id":2,"result":{"breakpoints":[{"line":6,"verified":true,"message":""}]}}
+{"id":3,"result":{"ok":true}}
+{"event":"stopped","params":{"reason":"breakpoint","file":"tests/fixtures/debug_app.js","line":6,"column":12,"depth":1}}
+{"id":4,"result":{"threads":[{"id":1,"name":"main"}]}}
+{"id":5,"result":{"frames":[{"index":0,"name":"main","file":"tests/fixtures/debug_app.js","line":6,"column":12}]}}
+{"id":6,"result":{"scopes":[{"name":"Locals","variablesReference":1000000}]}}
+{"id":7,"result":{"variables":[{"name":"items","value":"[1, 2, 3]","type":"array","variablesReference":1},{"name":"total","value":"<uninitialized>","type":"undefined","variablesReference":0},{"name":"summary","value":"<uninitialized>","type":"undefined","variablesReference":0},{"name":"add","value":"[Function: add]","type":"function","variablesReference":0}]}}
+{"id":8,"result":{"value":"4","type":"number","variablesReference":0}}
+{"id":9,"result":{"ok":true}}
+{"event":"stopped","params":{"reason":"step","file":"tests/fixtures/debug_app.js","line":2,"column":10,"depth":2}}
+{"id":10,"result":{"value":"3","type":"number","variablesReference":0}}
+{"id":11,"result":{"ok":true}}
+{"event":"stopped","params":{"reason":"breakpoint","file":"tests/fixtures/debug_app.js","line":6,"column":4,"depth":1}}
+{"id":12,"result":{"ok":true}}
